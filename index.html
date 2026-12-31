@@ -1,1 +1,357 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Corner Shop: Goods Sort Match</title>
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: {
+              50: '#FDFBF7',
+              100: '#FAF6EE',
+              200: '#F2ECE0',
+              300: '#E5DCCB',
+            },
+            navy: {
+              DEFAULT: '#2F3E5C',
+              dark: '#222E46',
+              light: '#45577B',
+            },
+            coral: {
+              DEFAULT: '#E06A4B',
+              dark: '#C95739',
+              soft: '#FDF0EC',
+            },
+            sage: {
+              DEFAULT: '#7FA893',
+              dark: '#5E8571',
+              soft: '#EEF5F1',
+            },
+          },
+          fontFamily: {
+            display: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', 'sans-serif'],
+            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'Roboto', 'sans-serif'],
+          },
+          boxShadow: {
+            soft: '0 8px 30px -12px rgba(47, 62, 92, 0.08)',
+            card: '0 4px 20px -4px rgba(47, 62, 92, 0.06)',
+            glow: '0 10px 25px -5px rgba(224, 106, 75, 0.28)',
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-cream-100 text-navy font-sans antialiased selection:bg-coral/20 selection:text-navy-dark min-h-screen flex flex-col">
 
+  <!-- Sticky Top Navigation -->
+  <header class="sticky top-0 z-50 bg-cream-100/85 backdrop-blur-md border-b border-cream-300/80">
+    <div class="max-w-4xl mx-auto px-5 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <!-- Brand -->
+      <a href="#top" class="flex items-center gap-2.5 group focus:outline-none">
+        <span class="w-9 h-9 rounded-xl bg-sage flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform">
+          <!-- Minimal Shop Icon SVG -->
+          <svg class="w-5 h-5 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+            <polyline points="9 22 9 12 15 12 15 22"></polyline>
+          </svg>
+        </span>
+        <div class="leading-tight">
+          <span class="block font-display font-bold text-sm sm:text-base text-navy tracking-tight">Corner Shop</span>
+          <span class="hidden sm:block text-[11px] font-medium text-navy-light/80">Goods Sort Match</span>
+        </div>
+      </a>
+
+      <!-- Quick Jump Links -->
+      <nav aria-label="Quick navigation" class="hidden md:flex items-center gap-1">
+        <a href="#overview" class="px-3 py-1.5 rounded-lg text-sm font-medium text-navy-light hover:text-navy hover:bg-cream-200/70 transition-colors">Overview</a>
+        <a href="#data" class="px-3 py-1.5 rounded-lg text-sm font-medium text-navy-light hover:text-navy hover:bg-cream-200/70 transition-colors">Data</a>
+        <a href="#storage" class="px-3 py-1.5 rounded-lg text-sm font-medium text-navy-light hover:text-navy hover:bg-cream-200/70 transition-colors">Storage</a>
+        <a href="#services" class="px-3 py-1.5 rounded-lg text-sm font-medium text-navy-light hover:text-navy hover:bg-cream-200/70 transition-colors">Services</a>
+        <a href="#contact" class="ml-2 px-4 py-1.5 rounded-full text-sm font-semibold bg-navy text-white hover:bg-navy-dark transition-colors shadow-sm">Contact</a>
+      </nav>
+
+      <!-- Mobile Contact Button -->
+      <a href="#contact" class="md:hidden px-3.5 py-1.5 rounded-full text-xs font-semibold bg-navy text-white hover:bg-navy-dark transition-colors">
+        Contact
+      </a>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="top" class="flex-1 w-full max-w-4xl mx-auto px-5 sm:px-6 pt-8 pb-20 sm:pt-12">
+
+    <!-- Hero Header Card -->
+    <section class="relative overflow-hidden bg-white rounded-3xl border border-cream-300/80 shadow-soft p-7 sm:p-11 mb-8">
+      <!-- Decorative Subtle Background Shapes -->
+      <div class="pointer-events-none absolute -top-20 -right-20 w-64 h-64 rounded-full bg-sage-soft blur-2xl opacity-80"></div>
+      <div class="pointer-events-none absolute -bottom-24 -left-16 w-64 h-64 rounded-full bg-coral-soft blur-2xl opacity-80"></div>
+
+      <div class="relative z-10">
+        <!-- Badge -->
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sage-soft border border-sage/30 text-sage-dark text-xs font-semibold tracking-wide uppercase mb-5">
+          <span class="w-2 h-2 rounded-full bg-sage-dark"></span>
+          Offline-First &bull; Zero Data Collection
+        </div>
+
+        <!-- Title -->
+        <h1 class="font-display font-extrabold text-3xl sm:text-5xl text-navy tracking-tight mb-4">
+          Privacy Policy
+        </h1>
+        <p class="text-navy-light text-base sm:text-lg max-w-2xl leading-relaxed mb-7">
+          Transparency matters to us. Here is a clear, straightforward look at how your privacy is protected while playing <strong>Corner Shop: Goods Sort Match</strong>.
+        </p>
+
+        <!-- Metadata Pills -->
+        <div class="flex flex-wrap gap-2.5">
+          <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-cream-50 border border-cream-300/80 text-xs sm:text-sm text-navy">
+            <span class="font-semibold text-navy-light">App:</span>
+            <span class="font-medium">Corner Shop: Goods Sort Match</span>
+            <code class="px-1.5 py-0.5 rounded bg-cream-200 text-navy-dark text-xs font-mono">com.beepub.cornershop</code>
+          </div>
+          <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-cream-50 border border-cream-300/80 text-xs sm:text-sm text-navy">
+            <span class="font-semibold text-navy-light">Developer:</span>
+            <span class="font-medium">BeePub</span>
+          </div>
+          <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-cream-50 border border-cream-300/80 text-xs sm:text-sm text-navy">
+            <span class="font-semibold text-navy-light">Effective Date:</span>
+            <span class="font-medium">January 1, 2027</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- At-a-Glance Highlights Grid -->
+    <section aria-label="Privacy highlights" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-10">
+      <!-- Highlight 1 -->
+      <div class="bg-white rounded-2xl border border-cream-300/80 p-5 shadow-card hover:-translate-y-0.5 transition-transform">
+        <div class="w-10 h-10 rounded-xl bg-sage-soft text-sage-dark flex items-center justify-center mb-3.5">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="1" y1="1" x2="23" y2="23"></line>
+            <path d="M16.72 11.06A10.94 10.94 0 0 1 19 12.55"></path>
+            <path d="M5 12.55a10.94 10.94 0 0 1 5.17-2.39"></path>
+            <path d="M10.71 5.05A16 16 0 0 1 22.58 9"></path>
+            <path d="M1.42 9a15.91 15.91 0 0 1 4.7-2.88"></path>
+            <path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path>
+            <line x1="12" y1="20" x2="12.01" y2="20"></line>
+          </svg>
+        </div>
+        <h2 class="font-display font-bold text-sm text-navy mb-1">100% Offline</h2>
+        <p class="text-xs text-navy-light leading-relaxed">Runs completely offline with no external servers.</p>
+      </div>
+
+      <!-- Highlight 2 -->
+      <div class="bg-white rounded-2xl border border-cream-300/80 p-5 shadow-card hover:-translate-y-0.5 transition-transform">
+        <div class="w-10 h-10 rounded-xl bg-coral-soft text-coral flex items-center justify-center mb-3.5">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+            <circle cx="8.5" cy="7" r="4"></circle>
+            <line x1="18" y1="8" x2="23" y2="13"></line>
+            <line x1="23" y1="8" x2="18" y2="13"></line>
+          </svg>
+        </div>
+        <h2 class="font-display font-bold text-sm text-navy mb-1">No Account Needed</h2>
+        <p class="text-xs text-navy-light leading-relaxed">No registration, sign-in, or personal profile required.</p>
+      </div>
+
+      <!-- Highlight 3 -->
+      <div class="bg-white rounded-2xl border border-cream-300/80 p-5 shadow-card hover:-translate-y-0.5 transition-transform">
+        <div class="w-10 h-10 rounded-xl bg-cream-200 text-navy flex items-center justify-center mb-3.5">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+          </svg>
+        </div>
+        <h2 class="font-display font-bold text-sm text-navy mb-1">No Ads or Trackers</h2>
+        <p class="text-xs text-navy-light leading-relaxed">Zero advertising SDKs or analytics libraries included.</p>
+      </div>
+
+      <!-- Highlight 4 -->
+      <div class="bg-white rounded-2xl border border-cream-300/80 p-5 shadow-card hover:-translate-y-0.5 transition-transform">
+        <div class="w-10 h-10 rounded-xl bg-sage-soft text-sage-dark flex items-center justify-center mb-3.5">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
+            <line x1="12" y1="18" x2="12.01" y2="18"></line>
+          </svg>
+        </div>
+        <h2 class="font-display font-bold text-sm text-navy mb-1">Local Save Only</h2>
+        <p class="text-xs text-navy-light leading-relaxed">Game progress stays privately on your device.</p>
+      </div>
+    </section>
+
+    <!-- Policy Sections -->
+    <div class="space-y-6">
+
+      <!-- Section 1 -->
+      <article id="overview" class="scroll-mt-24 bg-white rounded-2xl sm:rounded-3xl border border-cream-300/80 shadow-card p-6 sm:p-9">
+        <div class="flex items-center gap-3.5 mb-4">
+          <span class="w-9 h-9 rounded-xl bg-cream-200 text-navy font-display font-bold text-sm flex items-center justify-center shrink-0">01</span>
+          <h2 class="font-display font-bold text-xl sm:text-2xl text-navy tracking-tight">Overview</h2>
+        </div>
+        <p class="text-navy-light leading-relaxed text-[15px] sm:text-base">
+          This Privacy Policy explains how <strong class="text-navy">Corner Shop: Goods Sort Match</strong>
+          (package name <code class="px-1.5 py-0.5 rounded-md bg-cream-200 text-navy-dark text-sm font-mono">com.beepub.cornershop</code>),
+          developed by BeePub, handles user information. We respect your privacy and designed the current version of the game to run completely offline without collecting personal data.
+        </p>
+      </article>
+
+      <!-- Section 2 -->
+      <article id="data" class="scroll-mt-24 bg-white rounded-2xl sm:rounded-3xl border border-cream-300/80 shadow-card p-6 sm:p-9">
+        <div class="flex items-center gap-3.5 mb-4">
+          <span class="w-9 h-9 rounded-xl bg-coral-soft text-coral font-display font-bold text-sm flex items-center justify-center shrink-0">02</span>
+          <h2 class="font-display font-bold text-xl sm:text-2xl text-navy tracking-tight">Information We Collect</h2>
+        </div>
+
+        <!-- Highlighted Callout Box -->
+        <div class="rounded-2xl bg-sage-soft border border-sage/40 p-4 sm:p-5 mb-5 flex items-start gap-3.5">
+          <div class="w-8 h-8 rounded-lg bg-sage text-white flex items-center justify-center shrink-0 mt-0.5">
+            <svg class="w-4.5 h-4.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+          </div>
+          <p class="text-navy-dark font-semibold text-sm sm:text-[15px] leading-relaxed">
+            We do not collect, transmit, sell, or share any personal data or device identifiers.
+          </p>
+        </div>
+
+        <p class="text-navy-light leading-relaxed text-[15px] sm:text-base">
+          The app does not require account registration, does not request access to your location, camera, microphone, contacts, or photos, and does not connect to external servers.
+        </p>
+      </article>
+
+      <!-- Section 3 -->
+      <article id="storage" class="scroll-mt-24 bg-white rounded-2xl sm:rounded-3xl border border-cream-300/80 shadow-card p-6 sm:p-9">
+        <div class="flex items-center gap-3.5 mb-4">
+          <span class="w-9 h-9 rounded-xl bg-sage-soft text-sage-dark font-display font-bold text-sm flex items-center justify-center shrink-0">03</span>
+          <h2 class="font-display font-bold text-xl sm:text-2xl text-navy tracking-tight">Local Data Storage on Your Device</h2>
+        </div>
+        <p class="text-navy-light leading-relaxed text-[15px] sm:text-base mb-5">
+          To let you continue where you left off, the app stores gameplay progress locally on your device using standard Android private app storage (DataStore), including:
+        </p>
+
+        <ul class="space-y-3 mb-5">
+          <li class="flex items-start gap-3 p-3.5 rounded-xl bg-cream-50 border border-cream-200">
+            <span class="w-6 h-6 rounded-full bg-sage-soft text-sage-dark flex items-center justify-center shrink-0 mt-0.5">
+              <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </span>
+            <span class="text-navy text-sm sm:text-[15px] font-medium">Current level progress and completed levels</span>
+          </li>
+          <li class="flex items-start gap-3 p-3.5 rounded-xl bg-cream-50 border border-cream-200">
+            <span class="w-6 h-6 rounded-full bg-sage-soft text-sage-dark flex items-center justify-center shrink-0 mt-0.5">
+              <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </span>
+            <span class="text-navy text-sm sm:text-[15px] font-medium">In-game stars, coins, booster counts, and shop renovation choices</span>
+          </li>
+          <li class="flex items-start gap-3 p-3.5 rounded-xl bg-cream-50 border border-cream-200">
+            <span class="w-6 h-6 rounded-full bg-sage-soft text-sage-dark flex items-center justify-center shrink-0 mt-0.5">
+              <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </span>
+            <span class="text-navy text-sm sm:text-[15px] font-medium">Audio, music, and vibration preferences</span>
+          </li>
+        </ul>
+
+        <p class="text-navy-light leading-relaxed text-[15px] sm:text-base">
+          This data stays solely on your device and is never sent to us or any third party. You can delete all saved data at any time by clearing the app's storage in your Android device settings or by uninstalling the app.
+        </p>
+      </article>
+
+      <!-- Section 4 -->
+      <article id="services" class="scroll-mt-24 bg-white rounded-2xl sm:rounded-3xl border border-cream-300/80 shadow-card p-6 sm:p-9">
+        <div class="flex items-center gap-3.5 mb-4">
+          <span class="w-9 h-9 rounded-xl bg-cream-200 text-navy font-display font-bold text-sm flex items-center justify-center shrink-0">04</span>
+          <h2 class="font-display font-bold text-xl sm:text-2xl text-navy tracking-tight">Third-Party Services &amp; Advertising</h2>
+        </div>
+        <p class="text-navy-light leading-relaxed text-[15px] sm:text-base">
+          The current version of Corner Shop: Goods Sort Match does not include third-party advertising SDKs, analytics trackers, or external data-sharing libraries. If we introduce optional services such as Google Play Billing or Google AdMob in a future update, we will update this Privacy Policy and our Google Play Data Safety disclosures before releasing that update.
+        </p>
+      </article>
+
+      <!-- Section 5 -->
+      <article id="children" class="scroll-mt-24 bg-white rounded-2xl sm:rounded-3xl border border-cream-300/80 shadow-card p-6 sm:p-9">
+        <div class="flex items-center gap-3.5 mb-4">
+          <span class="w-9 h-9 rounded-xl bg-cream-200 text-navy font-display font-bold text-sm flex items-center justify-center shrink-0">05</span>
+          <h2 class="font-display font-bold text-xl sm:text-2xl text-navy tracking-tight">Children's Privacy</h2>
+        </div>
+        <p class="text-navy-light leading-relaxed text-[15px] sm:text-base">
+          Corner Shop: Goods Sort Match is intended for a general casual audience. Because the app does not collect any personal information from any users, we do not knowingly collect personal data from children under 13 (or the applicable age of digital consent in your region).
+        </p>
+      </article>
+
+      <!-- Section 6 -->
+      <article id="changes" class="scroll-mt-24 bg-white rounded-2xl sm:rounded-3xl border border-cream-300/80 shadow-card p-6 sm:p-9">
+        <div class="flex items-center gap-3.5 mb-4">
+          <span class="w-9 h-9 rounded-xl bg-cream-200 text-navy font-display font-bold text-sm flex items-center justify-center shrink-0">06</span>
+          <h2 class="font-display font-bold text-xl sm:text-2xl text-navy tracking-tight">Changes to This Policy</h2>
+        </div>
+        <p class="text-navy-light leading-relaxed text-[15px] sm:text-base">
+          We may update this Privacy Policy from time to time if app features change. Any updates will be posted on this page with a revised Effective Date.
+        </p>
+      </article>
+
+      <!-- Section 7: Contact Us Card -->
+      <article id="contact" class="scroll-mt-24 relative overflow-hidden bg-navy text-white rounded-2xl sm:rounded-3xl shadow-soft p-7 sm:p-10">
+        <!-- Subtle decorative circles -->
+        <div class="pointer-events-none absolute -top-16 -right-16 w-48 h-48 rounded-full bg-sage/20 blur-2xl"></div>
+        <div class="pointer-events-none absolute -bottom-16 -left-16 w-48 h-48 rounded-full bg-coral/20 blur-2xl"></div>
+
+        <div class="relative z-10 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+          <div class="max-w-lg">
+            <div class="inline-flex items-center gap-2 text-cream-200 text-xs font-semibold uppercase tracking-wider mb-3">
+              <span class="w-6 h-6 rounded-lg bg-white/10 flex items-center justify-center">07</span>
+              Contact Us
+            </div>
+            <h2 class="font-display font-bold text-xl sm:text-2xl text-white mb-2.5 leading-snug">
+              Have questions or feedback about our privacy practices?
+            </h2>
+            <p class="text-cream-200/90 text-sm sm:text-[15px] leading-relaxed">
+              If you have any questions about this Privacy Policy or the app, please contact us at:
+            </p>
+          </div>
+
+          <div class="shrink-0">
+            <a
+              href="mailto:appbee1010@gmail.com"
+              class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-2xl bg-coral hover:bg-coral-dark text-white font-display font-semibold text-sm sm:text-base shadow-glow transition-all hover:-translate-y-0.5 active:translate-y-0"
+            >
+              <span aria-hidden="true">✉️</span>
+              <span>appbee1010@gmail.com</span>
+            </a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <!-- Clean Footer -->
+  <footer class="border-t border-cream-300/80 bg-cream-50/70">
+    <div class="max-w-4xl mx-auto px-5 sm:px-6 py-7 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-navy-light">
+      <p>&copy; 2027 BeePub. All rights reserved.</p>
+      <a href="#top" class="inline-flex items-center gap-1.5 font-medium text-navy hover:text-coral transition-colors">
+        <span>Back to top</span>
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+</body>
+</html>
